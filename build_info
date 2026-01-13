@@ -1,0 +1,5 @@
+#To build the app
+docker build -t (your dockerhub username)/djangoapp:v1.0.0 .
+
+#To run the app
+docker run -d -p (your port num):(the app port num) --name djangoapp (your dockerhub username)/djangoapp:v1.0.0
